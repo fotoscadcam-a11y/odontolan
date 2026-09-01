@@ -1,4 +1,5 @@
 /* ======================== VARIABLES ======================== */
+/* Todas las variables aquí deben tener !important al final para sobreescribir los valores por defecto.*/
 :root {
 
     /* === Cabecera  === */
@@ -6,14 +7,23 @@
 
     /* Botones cabecera pero sirve para destacar otros elementos */
     --highlight: #cce0b7!important;
-    /* --highlight-contrast: var(--cover-text-color); */
+    --highlight-contrast: #008455 !important;
+    --highlight-inverse: #008455 !important;
 
 }
 
 
 /* ======================== Cabecera ======================== */
 
+  #header-arrow {
+      opacity: 0.8;
 
+
+    &:hover {
+
+      opacity: 1;
+    }
+  }
 
 /* ======================== Formulario ======================= */
 .contact-form{

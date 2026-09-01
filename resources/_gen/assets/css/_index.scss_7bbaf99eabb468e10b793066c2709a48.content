@@ -1,4 +1,3 @@
-@charset "UTF-8";
 :root {
   /* === Cover / Landing area === */
   --cover-text-color: #37501a;
@@ -418,85 +417,6 @@ a.fn-item {
   .card-container .card-content + .card-image {
     height: 140px; } }
 
-/* =========== Divs =========== */
-/* == Divs de columnas == */
-.columns_outer {
-  display: flex;
-  gap: 16px; }
-
-.columns_inner {
-  display: flex;
-  flex-direction: column; }
-
-/* == Divs botón == */
-.div_button {
-  align-self: top;
-  width: 150%;
-  height: 30vh;
-  background-color: var(--section-dark-bg-color);
-  color: #008455;
-  margin: 1em;
-  border-radius: 5%;
-  padding: 1em;
-  margin-top: 10%; }
-
-/* === Tarjetas carrusel == */
-.card-carousel-container {
-  position: relative;
-  margin: 2rem 0;
-  padding: 0 40px;
-  width: 100%; }
-
-.card-carousel {
-  display: flex;
-  gap: 1.5rem;
-  overflow-x: auto;
-  scroll-behavior: smooth;
-  padding: 1rem 0;
-  scrollbar-width: none;
-  margin-left: 3rem;
-  margin-right: 3rem;
-  /* El scroll-snap se desactiva temporalmente durante el reajuste mediante JS */
-  scroll-snap-type: x mandatory;
-  -webkit-mask-image: linear-gradient(to right, transparent, #000 3%, #000 97%, transparent);
-  mask-image: linear-gradient(to right, transparent, #000 3%, #000 97%, transparent); }
-
-.card-carousel.no-snap {
-  scroll-snap-type: none !important;
-  scroll-behavior: auto !important; }
-
-.card-carousel::-webkit-scrollbar {
-  display: none; }
-
-.carousel-card {
-  flex: 0 0 300px;
-  scroll-snap-align: center;
-  border: 1px solid #e2e8f0;
-  border-radius: 12px;
-  overflow: hidden;
-  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
-  background: var(--section-light-bg-color);
-  display: flex;
-  flex-direction: column; }
-
-.card-image img {
-  width: 100%;
-  height: 160px;
-  object-fit: cover; }
-
-.card-content {
-  padding: 3rem; }
-
-.card-content h3 {
-  font-size: 3rem; }
-
-/*
-  .card-content p {
-    font-size: 0.95rem;
-    color: #4a5568;
-    line-height: 1.5;
-    margin-bottom: 0;
-  } */
 html {
   height: 100%;
   max-height: 100%;
