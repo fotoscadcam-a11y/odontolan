@@ -1,0 +1,5 @@
+{
+  "dependencies": {
+    "@babylonjs/viewer": "^9.23.0"
+  }
+}
