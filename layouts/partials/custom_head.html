@@ -1,2 +1,4 @@
 {{ $styles := resources.Get "css/custom.css" | minify }}
 <link rel="stylesheet" href="{{ $styles.Permalink }}" media="screen">
+<!-- Babylon.js Viewer V2 Bundle -->
+<script type="module" src="https://cdn.babylonjs.com/viewer/babylon.viewer.js"></script>

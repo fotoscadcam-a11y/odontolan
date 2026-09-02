@@ -56,7 +56,10 @@
 	<meta itemprop="image" content="http://localhost:1313/images/cover-image.jpg">
 
 
-<link rel="stylesheet" href="http://localhost:1313/css/custom.min.css" media="screen"></head>
+<link rel="stylesheet" href="http://localhost:1313/css/custom.min.css" media="screen">
+
+<script type="module" src="https://cdn.babylonjs.com/viewer/babylon.viewer.js"></script>
+</head>
   <body>
 
 
@@ -184,12 +187,16 @@
             
         
             
-            <a class='fn-item' item_index='5' href='#contacto'>Contacto</a>
+            <a class='fn-item' item_index='5' href='#visualizador'>Visualizador</a>
+            
+        
+            
+            <a class='fn-item' item_index='6' href='#contacto'>Contacto</a>
             
         
         
             
-            <a class='fn-item' item_index='6' href='./#site-head'>Volver arriba</a>
+            <a class='fn-item' item_index='7' href='./#site-head'>Volver arriba</a>
         
     </div>
 
@@ -412,12 +419,32 @@ function scrollCarousel(id, direction) {
         
         
         <div class='post-holder'>
+            <article id='visualizador' class='post  '>
+                <header class="post-header">
+                    <h2 class="post-title">Visualizador</h2>
+                </header>
+                <section class="post-content">
+                    <p>&lt;babylon-viewer
+source=&ldquo;293819_arreglo.stl&rdquo;</p>
+<blockquote>
+</blockquote>
+</babylon-viewer>
+                </section>
+            </article>
+            <div class='post-after light'></div>
+        </div>
+        
+    
+        
+        
+        <div class='post-holder dark'>
             <article id='contacto' class='post  last'>
                 <header class="post-header">
                     <h2 class="post-title">Contacto</h2>
                 </header>
                 <section class="post-content">
-                    <form action="https://web3forms.com" method="POST" class="contact-form">
+                    <p>Contáctanos!
+<form action="https://web3forms.com" method="POST" class="contact-form">
   
   <input type="hidden" name="access_key" value="38b292a3-797a-4790-a5df-64d1423a25ae">
   
@@ -444,12 +471,11 @@ function scrollCarousel(id, direction) {
   
   
 </form>
-
-<p>Contáctanos!</p>
+</p>
 
                 </section>
             </article>
-            <div class='post-after light'></div>
+            <div class='post-after'></div>
         </div>
         
     
