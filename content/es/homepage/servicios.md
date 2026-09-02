@@ -26,3 +26,5 @@ header_menu_title: "Servicios"
   }
 ]
 {{< /carousel-cards >}}
+
+{{< stl-viewer src="/models/test.stl" >}}

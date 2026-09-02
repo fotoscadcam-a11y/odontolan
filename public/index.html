@@ -58,7 +58,6 @@
 
 <link rel="stylesheet" href="http://localhost:1313/css/custom.min.css" media="screen">
 
-<script type="module" src="https://cdn.babylonjs.com/viewer/babylon.viewer.js"></script>
 </head>
   <body>
 
@@ -187,16 +186,12 @@
             
         
             
-            <a class='fn-item' item_index='5' href='#visualizador'>Visualizador</a>
-            
-        
-            
-            <a class='fn-item' item_index='6' href='#contacto'>Contacto</a>
+            <a class='fn-item' item_index='5' href='#contacto'>Contacto</a>
             
         
         
             
-            <a class='fn-item' item_index='7' href='./#site-head'>Volver arriba</a>
+            <a class='fn-item' item_index='6' href='./#site-head'>Volver arriba</a>
         
     </div>
 
@@ -410,6 +405,43 @@ function scrollCarousel(id, direction) {
 </script>
 
 
+<script src="https://cdn.babylonjs.com/viewer/babylon.viewer.js"></script>
+
+
+<style>
+    .stl-container {
+        width: 100%;
+        height: 450px;
+        margin: 20px 0;
+        border: 1px solid #ddd;
+        border-radius: 8px;
+        overflow: hidden;
+    }
+    babylon {
+        width: 100%;
+        height: 100%;
+    }
+</style>
+
+<div class="stl-container">
+    <babylon extends="minimal">
+        
+        <model url="/models/test.stl"></model>
+        <scene>
+            
+            <clear-color r="0" g="0" b="0" a="0"></clear-color>
+        </scene>
+        <camera behavior.framing.mode="1" use-framing-behavior="true" >
+            
+            
+            <position x="0" y="-25" z="-100"></position>
+            
+            
+        </camera>
+    </babylon>
+</div>
+
+
                 </section>
             </article>
             <div class='post-after'></div>
@@ -419,25 +451,6 @@ function scrollCarousel(id, direction) {
         
         
         <div class='post-holder'>
-            <article id='visualizador' class='post  '>
-                <header class="post-header">
-                    <h2 class="post-title">Visualizador</h2>
-                </header>
-                <section class="post-content">
-                    <p>&lt;babylon-viewer
-source=&ldquo;293819_arreglo.stl&rdquo;</p>
-<blockquote>
-</blockquote>
-</babylon-viewer>
-                </section>
-            </article>
-            <div class='post-after light'></div>
-        </div>
-        
-    
-        
-        
-        <div class='post-holder dark'>
             <article id='contacto' class='post  last'>
                 <header class="post-header">
                     <h2 class="post-title">Contacto</h2>
@@ -475,7 +488,7 @@ source=&ldquo;293819_arreglo.stl&rdquo;</p>
 
                 </section>
             </article>
-            <div class='post-after'></div>
+            <div class='post-after light'></div>
         </div>
         
     
