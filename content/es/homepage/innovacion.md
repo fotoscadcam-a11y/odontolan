@@ -15,6 +15,8 @@ En Odontolan, el futuro es nuestro presente. Apostamos por las últimas tecnolo
 - **Equipo altamente cualificado:** Contamos con 20 profesionales especializados, garantizando precisión y excelencia en cada trabajo.
 {{< / div >}}
 {{< div "columns_inner" >}} 
-Placeholder de imagen
+
+{{< figure src="/images/500x500.png" alt="Alternative text" class="img" >}}
+
 {{< / div >}}
 {{< / div >}}

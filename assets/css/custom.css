@@ -68,17 +68,23 @@ height: 6rem;
 
 /* == Divs de columnas == */
 .columns_outer{
-  display:flex;
-  gap: 16px;
-  /* background-color: lightgray; */
+  display: flex;
+  flex: 1;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  justify-content: space-between;
+  align-items: center;
+  align-content: stretch;
+  gap: 8px;
 }
 
 .columns_inner{
-  display:flex;
-  flex-direction: column;
+  width: auto;
+  /* display:flex; */
+  /* flex-direction: column; */
 }
 
-/* == Divs botón == */
+/* ==== Divs botón ==== */
 
 .div_button
 {
@@ -200,4 +206,12 @@ height: 6rem;
       -webkit-mask-image: linear-gradient(to right, transparent, #000 4%, #000 96%, transparent);
       mask-image: linear-gradient(to right, transparent, #000 4%, #000 96%, transparent);
     }
+  }
+
+  /* ======================== Imagenes ======================== */
+  img {
+    flex-shrink: 0;
+    max-width: 100%;
+    flex-basis: max-content;
+    height: auto;
   }

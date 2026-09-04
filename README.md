@@ -18,3 +18,4 @@ Layouts son contenidos que añaden modificaciones y funcionalidades a la web. En
 
 El formulario está hecho a través de Web3Forms, que es un servicio externo que hace de intermediario para mandar lo que se rellene en el formulario directamente al email enlazado.
 En este momento está conectado al correo [fotoscadcam@gmail.com] en caso de que se quiera conectar a otro correo hay que crear una cuenta en su web https://web3forms.com/ e introducir la llave que se proporcione en [hugo.toml] en el parámetro [web3forms_key].
+
