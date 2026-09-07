@@ -3,27 +3,30 @@
 :root {
 
     /* === Cabecera  === */
-    /* --cover-text-color: #37501a; */
+    --cover-text-color: #016542 !important;
 
     /* Botones cabecera pero sirve para destacar otros elementos */
     --highlight: #cce0b7!important;
-    --highlight-contrast: #008455 !important;
+    --highlight-contrast: #003f29 !important;
     --highlight-inverse: #008455 !important;
     --section-dark-bg-color: #008455 !important;
     --section-dark-text-color: var(--section-light-bg-color)!important;
 
+    /* Color de texto del menú superior */
+    --sticky-menu-text-color: var(--cover-text-color)!important;
 }
 
 
 /* ======================== Cabecera ======================== */
 
   #header-arrow {
-      opacity: 0.8;
+      opacity: 1!important;
 
 
     &:hover {
-
       opacity: 1;
+      transform: translate(0px, 36px);
+      transition: transform 400ms cubic-bezier(0.34, 1.56, 0.29, 0.62);
     }
   }
 
@@ -101,6 +104,53 @@ height: 6rem;
 
 }
 
+.glass-card {
+  align-self: top;
+  /* min-width: 150%; */
+  /* height: 30vh; */
+  /* margin: 1em; */
+  border-radius: 5%;
+  padding: 1em;
+  /* margin-top: 10%; */
+
+  background: rgba(0, 132, 86, 0.596);
+  backdrop-filter: blur(16px) saturate(180%);
+  -webkit-backdrop-filter: blur(16px) saturate(180%);
+  border: 3px solid rgba(255, 255, 255, 0.20);
+  border-radius: 20px;
+  color: #ffffff;
+}
+
+.glass-card> a {
+  text-decoration: none!important;
+}
+
+.glass-card:hover > a {
+   color: #ffffff!important;
+  text-decoration: underline!important;
+
+}
+
+/* Fix email text on tablet */
+@media screen and (max-width: 59.999rem) {
+  .glass-card> a {
+  font-size: 1.2rem!important;
+}
+}
+
+/* Responsive: 1 column on mobile */
+@media screen and (max-width: 47.999rem){
+  .columns_outer{
+    flex-direction: column;
+  }
+
+
+  .glass-card {
+    max-width: 75%;
+  }
+  
+}
+
 /* ======================== Tarjetas carrusel ======================== */
 .card-carousel-container {
     position: relative;
@@ -155,10 +205,12 @@ height: 6rem;
 
   .card-content {
     padding: 3rem;
+   color: var(--section-light-text-color)!important;
   }
 
   .card-content h3 {
     font-size: 3rem;
+    color: var(--section-light-text-color)!important;
   }
 
  /*

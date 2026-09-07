@@ -195,19 +195,16 @@ a.fn-item {
   .post-holder.dark {
     --color-background: var(--section-dark-bg-color);
     background-color: var(--section-dark-bg-color);
-    /* Fix <hr> color
-    hr {
-     border-color: var(--section-dark-text-color);
-    }*/
-    /* h3
-    {
-          --color-text: var(--section-dark-text-color);
-    }
-          */ }
+    color: var(--section-dark-text-color); }
+    .post-holder.dark hr {
+      border-color: var(--section-dark-text-color); }
     .post-holder.dark .post-after {
       left: unset;
       right: 6%;
       border-top-color: var(--section-dark-bg-color); }
+    .post-holder.dark h3 {
+      color: var(--section-dark-text-color);
+      opacity: 0.75; }
   .post-holder .post-after {
     position: absolute;
     bottom: -40px;
