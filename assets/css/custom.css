@@ -9,6 +9,8 @@
     --highlight: #cce0b7!important;
     --highlight-contrast: #008455 !important;
     --highlight-inverse: #008455 !important;
+    --section-dark-bg-color: #008455 !important;
+    --section-dark-text-color: var(--section-light-bg-color)!important;
 
 }
 
@@ -69,13 +71,12 @@ height: 6rem;
 /* == Divs de columnas == */
 .columns_outer{
   display: flex;
-  flex: 1;
   flex-direction: row;
   flex-wrap: nowrap;
   justify-content: space-between;
   align-items: center;
   align-content: stretch;
-  gap: 8px;
+  gap: 2rem;
 }
 
 .columns_inner{
@@ -209,9 +210,27 @@ height: 6rem;
   }
 
   /* ======================== Imagenes ======================== */
-  img {
+  .figure {
     flex-shrink: 0;
+    padding: 0;
+    margin: 0;
     max-width: 100%;
     flex-basis: max-content;
     height: auto;
   }
+
+  /* ==================== Barra de navegación ==================== */
+  /* Chrome, Edge, Safari */
+::-webkit-scrollbar { width: 10px; }
+::-webkit-scrollbar-track { background: var(--section-light-bg-color); }
+::-webkit-scrollbar-thumb {
+  background: var(--section-dark-bg-color);
+  border-radius: 8px;
+}
+::-webkit-scrollbar-thumb:hover { background: var(--section-dark-bg-color); }
+
+/* Firefox */
+* {
+  scrollbar-color: var(--section-dark-bg-color) var(--section-light-bg-color);
+  scrollbar-width: auto;
+}

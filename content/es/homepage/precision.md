@@ -8,11 +8,11 @@ header_menu: true
 
 {{< div "columns_outer" >}} 
 
-{{< div "columns_inner" >}}
 
-{{< figure src="/images/500x500.png" alt="Alternative text" >}}
 
-{{< / div >}}
+{{< figure src="/images/250x250.png" alt="Alternative text" class="figure">}}
+
+
 {{< div "columns_inner" >}}
 En Odontolan, no solo fabricamos prótesis dentales según las prescripciones del odontólogo, sino que también trabajamos en estrecha colaboración con cada clínica. Ofrecemos asesoramiento experto, elaboramos presupuestos personalizados y aportamos soluciones adaptadas a cada caso, garantizando la mejor opción para cada paciente.
 

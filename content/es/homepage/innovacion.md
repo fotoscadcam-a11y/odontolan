@@ -14,9 +14,7 @@ En Odontolan, el futuro es nuestro presente. Apostamos por las últimas tecnolo
 - **Laboratorio dental integral:** Ofrecemos soluciones restaurativas personalizadas, incluyendo: Prótesis removibles y fijas, Prótesis sobre implantes, Tratamientos estéticos, Ortodoncia y férulas, Soluciones correctoras
 - **Equipo altamente cualificado:** Contamos con 20 profesionales especializados, garantizando precisión y excelencia en cada trabajo.
 {{< / div >}}
-{{< div "columns_inner" >}} 
 
-{{< figure src="/images/500x500.png" alt="Alternative text" class="img" >}}
+{{< figure src="/images/300x400.png" alt="Alternative text" class="figure" >}}
 
-{{< / div >}}
 {{< / div >}}
