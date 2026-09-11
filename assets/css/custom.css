@@ -5,6 +5,9 @@
     /* === Cabecera  === */
     --cover-text-color: #016542 !important;
 
+    /* Dark section - background color */
+    --section-dark-bg-color: #cce0b7!important;
+
     /* Botones cabecera pero sirve para destacar otros elementos */
     --highlight: #cce0b7!important;
     --highlight-contrast: #003f29 !important;
@@ -286,3 +289,24 @@ height: 6rem;
   scrollbar-color: var(--section-dark-bg-color) var(--section-light-bg-color);
   scrollbar-width: auto;
 }
+
+/* ========== Sticky menus =========== */
+
+  .fixed-nav {
+    opacity: 1;
+    position: fixed;
+    top: 0px;
+    left: 0px;
+    right: 0px;
+    flex-wrap: wrap;
+    flex-direction: row;
+    width: 100vw;
+    z-index: 99999;
+    background: var(--color-background);
+    border-radius: 0;
+    text-align: center;
+    padding: 4px;
+    display: flex;
+    align-content: center;
+
+  }
