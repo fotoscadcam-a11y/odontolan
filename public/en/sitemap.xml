@@ -14,6 +14,8 @@
                 href="http://localhost:1313/eu/"
                 />
   </url><url>
+    <loc>http://localhost:1313/legal/</loc>
+  </url><url>
     <loc>http://localhost:1313/license/</loc>
     <xhtml:link
                 rel="alternate"
