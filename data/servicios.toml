@@ -1,0 +1,23 @@
+[[items]]
+title = "Tarjeta Uno"
+image = "/images/250x250.png"
+description = "Esta es la descripción de la primera tarjeta."
+url = ""
+
+[[items]]
+title = "Tarjeta Dos"
+image = "/images/250x250.png"
+description = "Esta es la descripción de la segunda tarjeta."
+url = ""
+
+[[items]]
+title = "Tarjeta Tres"
+image = "/images/250x250.png"
+description = "Esta es la descripción de la tercera tarjeta."
+url = ""
+
+[[items]]
+title = "Tarjeta Cuatro"
+image = "/images/250x250.png"
+description = "Esta es la descripción de la cuarta tarjeta."
+url = ""

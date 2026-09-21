@@ -5,8 +5,12 @@ weight: 4
 header_menu: true
 header_menu_title: "Servicios"
 ---
+{{< card-grid "servicios" >}}
 
-{{< carousel-cards id="caracteristicas-producto" >}}
+
+
+
+ <!--{{< carousel-cards id="caracteristicas-producto" >}}
 [
   {
     "title": "Rendimiento Veloz",
@@ -25,6 +29,6 @@ header_menu_title: "Servicios"
     "description": "Documentación clara con SDKs listos para usar en tus lenguajes de programación favoritos."
   }
 ]
-{{< /carousel-cards >}}
+{{< /carousel-cards >}}  -->
 
 {{< stl-viewer src="/models/test.stl" >}}

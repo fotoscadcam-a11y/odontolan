@@ -33,6 +33,9 @@
     }
   }
 
+/* ======================== Cuerpo ======================== */
+
+  
 /* ======================== Formulario ======================= */
 .contact-form{
  width: 100%;
@@ -172,7 +175,7 @@ height: 6rem;
     margin-left: 3rem ;
     margin-right: 3rem ;
     
-    /* El scroll-snap se desactiva temporalmente durante el reajuste mediante JS */
+/* El scroll-snap se desactiva temporalmente durante el reajuste mediante JS */
     scroll-snap-type: x mandatory;
     
     -webkit-mask-image: linear-gradient(to right, transparent, #000 3%, #000 97%, transparent);
@@ -295,9 +298,10 @@ height: 6rem;
   .fixed-nav {
     opacity: 1;
     position: fixed;
+    padding: 1rem;
+    padding-left: 2rem;
+    gap: 1rem;
     top: 0px;
-    left: 0px;
-    right: 0px;
     flex-wrap: wrap;
     flex-direction: row;
     width: 100vw;
@@ -305,8 +309,35 @@ height: 6rem;
     background: var(--color-background);
     border-radius: 0;
     text-align: center;
-    padding: 4px;
+    font-size: 2rem;
+    margin: 0;
     display: flex;
     align-content: center;
 
+  box-shadow: 0px 2px 4px 0px rgba(0,0,0,0.08),
+         0px 10px 20px -8px rgba(0,0,0,0.15),
+         0px 30px 50px -10px rgba(0,0,0,0.12);
+
+  }
+
+/* ====================================== GRID DE CARTAS ================================ */
+  .card-grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+  }
+
+  .card {
+      border: 1px solid #e2e8f0;
+      border-radius: 8px;
+      overflow: hidden; 
+      display: flex;
+      flex-direction:column;
+  }
+
+  .card-description {
+      padding: 1rem;
+      display: flex;
+      flex-direction: column;
+      flex-grow: 1;
   }
