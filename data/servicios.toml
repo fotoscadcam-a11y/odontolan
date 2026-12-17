@@ -1,23 +1,35 @@
 [[items]]
-title = "Tarjeta Uno"
+title = "Removible"
 image = "/images/250x250.png"
-description = "Esta es la descripción de la primera tarjeta."
+description = "Prótesis dental Removible."
 url = ""
 
 [[items]]
-title = "Tarjeta Dos"
+title = "Combinada"
 image = "/images/250x250.png"
-description = "Esta es la descripción de la segunda tarjeta."
+description = "Soluciones combinadas para prótesis dentales."
 url = ""
 
 [[items]]
-title = "Tarjeta Tres"
+title = "Fija"
 image = "/images/250x250.png"
-description = "Esta es la descripción de la tercera tarjeta."
+description = "Prótesis dental."
 url = ""
 
 [[items]]
-title = "Tarjeta Cuatro"
+title = "Férulas y Apnea"
+image = "/images/250x250.png"
+description = "Esta es la descripción de la cuarta tarjeta."
+url = ""
+
+[[items]]
+title = "CAD"
+image = "/images/250x250.png"
+description = "Esta es la descripción de la cuarta tarjeta."
+url = ""
+
+[[items]]
+title = "Removible"
 image = "/images/250x250.png"
 description = "Esta es la descripción de la cuarta tarjeta."
 url = ""
