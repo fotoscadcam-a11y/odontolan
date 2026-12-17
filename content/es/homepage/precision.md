@@ -1,10 +1,11 @@
 ---
-title: "Precisión"
+title: "Precisión para cada paciente"
 weight: 2
 header_menu: true
+header_menu_title: "Precisión"
+navigation_menu_title: "Precisión"
 ---
 
-### Para cada paciente
 
 {{< div "columns_outer" >}} 
 

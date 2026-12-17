@@ -1,10 +1,10 @@
 ---
-title: "Innovación"
+title: "Innovación en cada prótesis"
 weight: 3
 header_menu: true
+header_menu_title: "Innovación"
+navigation_menu_title: "Innovación"
 ---
-
-### Innovación en cada prótesis
 
 En Odontolan, el futuro es nuestro presente. Apostamos por las últimas tecnologías y la digitalización para ofrecer un servicio eficiente y de máxima calidad.
 {{< div "columns_outer" >}} 

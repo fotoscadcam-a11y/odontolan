@@ -17,6 +17,9 @@
 
     /* Color de texto del menú superior */
     --sticky-menu-text-color: var(--cover-text-color)!important;
+
+    /* Tamaño espaciado lateral de los posts */
+      --post-side-space: 10%;
 }
 
 
@@ -34,6 +37,23 @@
   }
 
 /* ======================== Cuerpo ======================== */
+
+.post {
+  max-width: 66% !important;
+}
+
+/* Que tenga un pelin menos margen lateral en tablet*/
+@media screen and (max-width: 64rem) {
+  .post {
+    max-width: 80% !important;}
+}
+
+/* Que tenga menos margen lateral en móvil*/
+@media screen and (max-width: 47.999rem) {
+  .post {
+    max-width: 90% !important;}
+}
+
 
   
 /* ======================== Formulario ======================= */
@@ -116,7 +136,7 @@ height: 6rem;
   /* height: 30vh; */
   /* margin: 1em; */
   border-radius: 5%;
-  padding: 1em;
+  padding: 1rem;
   /* margin-top: 10%; */
 
   background: rgba(0, 132, 86, 0.596);
@@ -138,18 +158,17 @@ height: 6rem;
 }
 
 /* Fix email text on tablet */
-@media screen and (max-width: 59.999rem) {
+/* @media screen and (max-width: 59.999rem) {
   .glass-card> a {
   font-size: 1.2rem!important;
 }
-}
+} */
 
 /* Responsive: 1 column on mobile */
 @media screen and (max-width: 47.999rem){
   .columns_outer{
     flex-direction: column;
   }
-
 
   .glass-card {
     max-width: 75%;
@@ -279,7 +298,7 @@ height: 6rem;
 
   /* ==================== Barra de navegación ==================== */
   /* Chrome, Edge, Safari */
-::-webkit-scrollbar { width: 10px; }
+::-webkit-scrollbar { width: 10px; z-index: 99; }
 ::-webkit-scrollbar-track { background: var(--section-light-bg-color); }
 ::-webkit-scrollbar-thumb {
   background: var(--section-dark-bg-color);
@@ -291,6 +310,7 @@ height: 6rem;
 * {
   scrollbar-color: var(--section-dark-bg-color) var(--section-light-bg-color);
   scrollbar-width: auto;
+  z-index: 99;
 }
 
 /* ========== Sticky menus =========== */
@@ -323,7 +343,7 @@ height: 6rem;
 /* ====================================== GRID DE CARTAS ================================ */
   .card-grid{
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
     gap: 1.5rem;
   }
 
@@ -341,3 +361,10 @@ height: 6rem;
       flex-direction: column;
       flex-grow: 1;
   }
+
+  /* Dos filas en móvil*/
+@media screen and (max-width: 64rem) {
+  .card-grid {
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  }
+}

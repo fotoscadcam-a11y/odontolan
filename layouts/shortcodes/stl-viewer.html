@@ -25,15 +25,17 @@
             <!-- r, g, b do not matter if Alpha (a) is set to 0 (transparent) -->
             <clear-color r="0" g="0" b="0" a="0"></clear-color>
         </scene>
-        <camera behavior.framing.mode="1" use-framing-behavior="true" >
+        {{/* <camera behavior.framing.mode="1" use-framing-behavior="true" >
             <!-- Radius pushes the default camera unit back if framing struggles -->
             <!-- Increase this number (e.g., to 150 or 300) if your STL mesh is massive -->
             <position x="0" y="-25" z="-100"></position>
             
-            {{/* <behaviors>
+            <behaviors>
                 <!-- radius-scale multiplier ensures it scales out beyond the bounding sphere boundary -->
                 <framing radius-scale="0.5" zoom-on-bounding-info="true"></framing>
-            </behaviors> */}}
-        </camera>
+            </behaviors> 
+
+        </camera> */}}
+        
     </babylon>
 </div>

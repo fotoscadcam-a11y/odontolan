@@ -19,9 +19,8 @@ Hoy, **más de 25 años después**, seguimos siendo un laboratorio dental de ref
 
 {{< div class="columns_inner, glass-card" style="width:175%">}}
 **¿Eres un profesional del sector de la odontología?**
-Contáctanos:
-{{< div class="glass-card" >}}
-laboratorio@odontolan.com
+{{< div class="glass-card" style="font-size:1.9rem" >}}
+[¡Contáctanos!](#contacto)
 {{< / div >}}
 
 
