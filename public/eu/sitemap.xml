@@ -5,7 +5,7 @@
     <loc>http://localhost:1313/eu/</loc>
     <xhtml:link
                 rel="alternate"
-                hreflang="en"
+                hreflang="es"
                 href="http://localhost:1313/"
                 />
     <xhtml:link
@@ -17,7 +17,7 @@
     <loc>http://localhost:1313/eu/license/</loc>
     <xhtml:link
                 rel="alternate"
-                hreflang="en"
+                hreflang="es"
                 href="http://localhost:1313/license/"
                 />
     <xhtml:link
