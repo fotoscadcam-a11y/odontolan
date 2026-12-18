@@ -18,8 +18,6 @@
     /* Color de texto del menú superior */
     --sticky-menu-text-color: var(--cover-text-color)!important;
 
-    /* Tamaño espaciado lateral de los posts */
-      --post-side-space: 10%;
 }
 
 
@@ -38,21 +36,21 @@
 
 /* ========================= Cuerpo ========================= */
 
-.post {
-  max-width: 66% !important;
-}
+ .post {
+  max-width: 900px !important;
+} 
 
 /* Que tenga un pelin menos margen lateral en tablet*/
-@media screen and (max-width: 64rem) {
+/* @media screen and (max-width: 64rem) {
   .post {
-    max-width: 80% !important;}
-}
+    max-width: 700px !important;}
+} */
 
 /* Que tenga menos margen lateral en móvil*/
-@media screen and (max-width: 47.999rem) {
+/* @media screen and (max-width: 47.999rem) {
   .post {
     max-width: 90% !important;}
-}
+} */
 
 /* ========================= Contenido ========================= */
 
