@@ -59,7 +59,7 @@
 }
 
   
-/* ======================== Formulario ======================= */
+/* ========================= Formulario ========================= */
 .contact-form{
  width: 100%;
  padding-top: 2rem;
@@ -79,14 +79,29 @@
 
 .form-group > input {
  /* width: 80%; */
- height: 2rem;
+ height: 4rem;
  padding: 1rem;
+ border: 2px solid var(--highlight-inverse);
+ box-sizing: border-box;
+ border-radius: 0.5rem;
+ outline: none;
+ background-color: #faf9f6;
 }
 
 .form-group > textarea {
- /* width: 80%; */
-height: 6rem;
+ height: 6rem;
  padding: 1rem;
+ border: 2px solid var(--highlight-inverse);
+ box-sizing: border-box;
+ border-radius: 0.5rem;
+ outline: none;
+ background-color: #faf9f6;
+}
+
+.form-group > input:focus , textarea:focus {
+ border: 2px solid var(--highlight);
+ border-radius: 0.5rem;
+ background-color: #fff;
 }
 
 .form-group > button {
@@ -100,7 +115,7 @@ height: 6rem;
   overflow: hidden;
   position: relative;
   height: 2.8em;
-  width: 20%;
+  width: 150px;
   padding: 1rem;
   align-self: flex-end;
 }
